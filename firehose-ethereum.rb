@@ -5,21 +5,21 @@
 class FirehoseEthereum < Formula
   desc ""
   homepage "https://github.com/streamingfast/firehose-ethereum"
-  version "2.25.0"
+  version "2.26.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/streamingfast/firehose-ethereum/releases/download/v2.25.0/firehose-ethereum_darwin_x86_64.tar.gz"
-      sha256 "f82961b1c46e81f5ed1340bfd2508e35d85a2815dea5d7217447fca162385bfb"
+      url "https://github.com/streamingfast/firehose-ethereum/releases/download/v2.26.0/firehose-ethereum_darwin_x86_64.tar.gz"
+      sha256 "6a26bd882a2794970b500ab684d3e1f1c74715d0270c225a8e68debcddb6e7b2"
 
       define_method(:install) do
         bin.install "fireeth"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/streamingfast/firehose-ethereum/releases/download/v2.25.0/firehose-ethereum_darwin_arm64.tar.gz"
-      sha256 "e39b8fd920a66d2f870b10f1671581faa08cb49f826d782df65a883c1cf0e460"
+      url "https://github.com/streamingfast/firehose-ethereum/releases/download/v2.26.0/firehose-ethereum_darwin_arm64.tar.gz"
+      sha256 "041449d2d2af64213a73c05a45f47c2d3c26a13b4ca14049094caaa40ff3ee4a"
 
       define_method(:install) do
         bin.install "fireeth"
@@ -29,15 +29,15 @@ class FirehoseEthereum < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/streamingfast/firehose-ethereum/releases/download/v2.25.0/firehose-ethereum_linux_x86_64.tar.gz"
-      sha256 "7c6460983bc8d7805a767f3dc597b6be67ce25a8bb1fd10b8cf81b8fb102ea99"
+      url "https://github.com/streamingfast/firehose-ethereum/releases/download/v2.26.0/firehose-ethereum_linux_x86_64.tar.gz"
+      sha256 "ebf13d4802d40db64046d95279d441e8f0d1e4ba88a5c848248a8c92eacb3eda"
       define_method(:install) do
         bin.install "fireeth"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/streamingfast/firehose-ethereum/releases/download/v2.25.0/firehose-ethereum_linux_arm64.tar.gz"
-      sha256 "b0f8b7cace081ec34bbecbb3a89a012b8fcbb58d7748d93e8342df354d7d5114"
+      url "https://github.com/streamingfast/firehose-ethereum/releases/download/v2.26.0/firehose-ethereum_linux_arm64.tar.gz"
+      sha256 "2a2de00c0c5dc96b84a06c9d5348ad5f65f488b9798f7cb80bf316f968b03a42"
       define_method(:install) do
         bin.install "fireeth"
       end
