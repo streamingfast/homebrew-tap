@@ -5,21 +5,21 @@
 class FirehoseCore < Formula
   desc ""
   homepage "https://github.com/streamingfast/firehose-core"
-  version "1.22.1"
+  version "1.23.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/streamingfast/firehose-core/releases/download/v1.22.1/firehose-core_darwin_x86_64.tar.gz"
-      sha256 "fc08e116859168003c534adf046945457c6c735e994da839ca57d57c938110d8"
+      url "https://github.com/streamingfast/firehose-core/releases/download/v1.23.0/firehose-core_darwin_x86_64.tar.gz"
+      sha256 "19a66956594e953f80c21101ac61a55e00586bd177a76370cd0c5e23565edf83"
 
       define_method(:install) do
         bin.install "firecore"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/streamingfast/firehose-core/releases/download/v1.22.1/firehose-core_darwin_arm64.tar.gz"
-      sha256 "df6e36f97dbe4385c50ea5d7c6779b157ff41e075888311d5fa9ee46fd76e9de"
+      url "https://github.com/streamingfast/firehose-core/releases/download/v1.23.0/firehose-core_darwin_arm64.tar.gz"
+      sha256 "e608116092ef5341c3b496831ec218ee00f200e340e503d0ac59221ba330d61b"
 
       define_method(:install) do
         bin.install "firecore"
@@ -29,15 +29,15 @@ class FirehoseCore < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/streamingfast/firehose-core/releases/download/v1.22.1/firehose-core_linux_x86_64.tar.gz"
-      sha256 "4a7031bfca587f43edbb733a756ce772a82f7061d8d1acadba022dcf6ddf64d4"
+      url "https://github.com/streamingfast/firehose-core/releases/download/v1.23.0/firehose-core_linux_x86_64.tar.gz"
+      sha256 "a321cfc0ef1ac36b2d4e7717a522c7a4287bfb2b46a0b7264e01f478188c76b3"
       define_method(:install) do
         bin.install "firecore"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/streamingfast/firehose-core/releases/download/v1.22.1/firehose-core_linux_arm64.tar.gz"
-      sha256 "06eafa80b9f03a366ea6fc4dc1bab63e704f61193b448fdbffca48b6d4598bd7"
+      url "https://github.com/streamingfast/firehose-core/releases/download/v1.23.0/firehose-core_linux_arm64.tar.gz"
+      sha256 "db329bac2416f667ccf60aa1b6cc907956d903769833162242e0d21f757d2abc"
       define_method(:install) do
         bin.install "firecore"
       end
