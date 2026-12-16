@@ -5,21 +5,21 @@
 class FirehoseBitcoin < Formula
   desc ""
   homepage "https://github.com/streamingfast/firehose-bitcoin"
-  version "1.1.2"
+  version "1.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/streamingfast/firehose-bitcoin/releases/download/v1.1.2/firehose-bitcoin_darwin_x86_64.tar.gz"
-      sha256 "c5d8540b0ba562e8c6569c6c1e8672172b2e6d88373099e31d5d61ddadea4e5b"
+      url "https://github.com/streamingfast/firehose-bitcoin/releases/download/v1.2.0/firehose-bitcoin_darwin_x86_64.tar.gz"
+      sha256 "821fb34b02a90e80cf61d729049707d76bb356ebc4de7884b232c8d10371aedc"
 
       define_method(:install) do
         bin.install "firebtc"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/streamingfast/firehose-bitcoin/releases/download/v1.1.2/firehose-bitcoin_darwin_arm64.tar.gz"
-      sha256 "1dd26c4e72fb8689b98583eed2bc6c836b11dd58eee61f089f2230dfeb850ba9"
+      url "https://github.com/streamingfast/firehose-bitcoin/releases/download/v1.2.0/firehose-bitcoin_darwin_arm64.tar.gz"
+      sha256 "fbaef72e536ec5d2b76caa6fdddb9548ad9ca618ce685780d4a81b78aefc642b"
 
       define_method(:install) do
         bin.install "firebtc"
@@ -29,15 +29,15 @@ class FirehoseBitcoin < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/streamingfast/firehose-bitcoin/releases/download/v1.1.2/firehose-bitcoin_linux_x86_64.tar.gz"
-      sha256 "74fea05d2cdbe3cb57dfe9dc60c55c7a3a5763630ef020ae4e7c6314c5e9aca7"
+      url "https://github.com/streamingfast/firehose-bitcoin/releases/download/v1.2.0/firehose-bitcoin_linux_x86_64.tar.gz"
+      sha256 "515ef533dbf3c1a46a3e5778856cddc84d7bb1380fbbe633b28cf3631892c38a"
       define_method(:install) do
         bin.install "firebtc"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/streamingfast/firehose-bitcoin/releases/download/v1.1.2/firehose-bitcoin_linux_arm64.tar.gz"
-      sha256 "eb0afecaf7f4f5c8e5ea96d27cee200ce06dd14d56314ad74613f6948fff04e1"
+      url "https://github.com/streamingfast/firehose-bitcoin/releases/download/v1.2.0/firehose-bitcoin_linux_arm64.tar.gz"
+      sha256 "917951572e5ffacb2c72522fcc1446b40dd118971fa2ed969c2c213793a73f3b"
       define_method(:install) do
         bin.install "firebtc"
       end
