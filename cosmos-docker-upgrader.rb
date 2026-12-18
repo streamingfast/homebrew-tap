@@ -5,21 +5,21 @@
 class CosmosDockerUpgrader < Formula
   desc ""
   homepage "https://github.com/streamingfast/cosmos-docker-upgrader"
-  version "1.1.3"
+  version "1.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/streamingfast/cosmos-docker-upgrader/releases/download/v1.1.3/cosmos-docker-upgrader_darwin_x86_64.tar.gz"
-      sha256 "a7011fce481929b7fbc833a5b4799b6bd6983787b9359894f20171dc08e3cd39"
+      url "https://github.com/streamingfast/cosmos-docker-upgrader/releases/download/v1.2.0/cosmos-docker-upgrader_darwin_x86_64.tar.gz"
+      sha256 "67afa72fcbb1c6d37dcfa4dab4ddb4e0ab03e3fb9d76ffbdf1e7131208f2aecb"
 
       define_method(:install) do
         bin.install "cosmos-docker-upgrader"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/streamingfast/cosmos-docker-upgrader/releases/download/v1.1.3/cosmos-docker-upgrader_darwin_arm64.tar.gz"
-      sha256 "1becaf5291a855e8f9f40641293d3ead2affb0a5066a2ca40fb04357f28420b9"
+      url "https://github.com/streamingfast/cosmos-docker-upgrader/releases/download/v1.2.0/cosmos-docker-upgrader_darwin_arm64.tar.gz"
+      sha256 "9cdf0245c389772d6bfb9bf8c3d20d66a60bc8c077b2e09845651298167b92d0"
 
       define_method(:install) do
         bin.install "cosmos-docker-upgrader"
@@ -29,15 +29,15 @@ class CosmosDockerUpgrader < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/streamingfast/cosmos-docker-upgrader/releases/download/v1.1.3/cosmos-docker-upgrader_linux_x86_64.tar.gz"
-      sha256 "79620b37a834ee516e0250ad842e22f3ccd4ba0762922818f0e19c9fb35b9cb6"
+      url "https://github.com/streamingfast/cosmos-docker-upgrader/releases/download/v1.2.0/cosmos-docker-upgrader_linux_x86_64.tar.gz"
+      sha256 "76253589106563613b881f627d9676c3941cc60a5cad6703e82b394cd48b3f31"
       define_method(:install) do
         bin.install "cosmos-docker-upgrader"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/streamingfast/cosmos-docker-upgrader/releases/download/v1.1.3/cosmos-docker-upgrader_linux_arm64.tar.gz"
-      sha256 "d655519ae0193324a3341999e279e98d316d99803a94d1a9161c75c40e1016a5"
+      url "https://github.com/streamingfast/cosmos-docker-upgrader/releases/download/v1.2.0/cosmos-docker-upgrader_linux_arm64.tar.gz"
+      sha256 "c755d429af2ae2e952ea1b82c3471a9b583ee43e3534add1ef3dc4e90e0e5d57"
       define_method(:install) do
         bin.install "cosmos-docker-upgrader"
       end
