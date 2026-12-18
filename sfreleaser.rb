@@ -5,21 +5,21 @@
 class Sfreleaser < Formula
   desc ""
   homepage "https://github.com/streamingfast/sfreleaser"
-  version "0.21.0"
+  version "0.21.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/streamingfast/sfreleaser/releases/download/v0.21.0/sfreleaser_darwin_x86_64.tar.gz"
-      sha256 "da3fec2914716b93c90eaee340c3728b713bd0b2dedee9cbc911d691cc733bb9"
+      url "https://github.com/streamingfast/sfreleaser/releases/download/v0.21.1/sfreleaser_darwin_x86_64.tar.gz"
+      sha256 "1fdf561450fc8dffdfc57fbd832035296e91a3b480928c175a3b0f2e5fa58468"
 
       define_method(:install) do
         bin.install "sfreleaser"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/streamingfast/sfreleaser/releases/download/v0.21.0/sfreleaser_darwin_arm64.tar.gz"
-      sha256 "410469f5ce591c17e9f508e518b36c32448d3c04057a0d59ce7d1c3522c8e422"
+      url "https://github.com/streamingfast/sfreleaser/releases/download/v0.21.1/sfreleaser_darwin_arm64.tar.gz"
+      sha256 "fa6758c93cace52b5c9cf0fd2e7c82c4fef24fe3193470490944f71486586b7b"
 
       define_method(:install) do
         bin.install "sfreleaser"
@@ -29,15 +29,15 @@ class Sfreleaser < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/streamingfast/sfreleaser/releases/download/v0.21.0/sfreleaser_linux_x86_64.tar.gz"
-      sha256 "af4404cd1c26fb9bc76553b44c0e8f0892195558a7b8173830766a79f5aed070"
+      url "https://github.com/streamingfast/sfreleaser/releases/download/v0.21.1/sfreleaser_linux_x86_64.tar.gz"
+      sha256 "2f49be9329791060f1a3333f5cb844699a00a6957cf521da71c178ffa9507488"
       define_method(:install) do
         bin.install "sfreleaser"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/streamingfast/sfreleaser/releases/download/v0.21.0/sfreleaser_linux_arm64.tar.gz"
-      sha256 "d80770d4b128658fb36749fc7e0dea9917edd150ea32fa238deca15b7fd67d89"
+      url "https://github.com/streamingfast/sfreleaser/releases/download/v0.21.1/sfreleaser_linux_arm64.tar.gz"
+      sha256 "10a88b383a6a9145a9ea282483e67a7809659a2279c2ae420789f87511551d5d"
       define_method(:install) do
         bin.install "sfreleaser"
       end
